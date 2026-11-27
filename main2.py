@@ -15,7 +15,7 @@ while is_run == True:
         print("Введите побольше")
 
     if user_number == comp_number:
-        print("Ураааа вы угадали!!")
+        print("ТАДААААААААААААМ!!")
         is_run = False
         
 print(f"вы потратили на это {count_tries} попыток")
